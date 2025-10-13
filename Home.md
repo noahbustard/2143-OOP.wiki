@@ -1,4 +1,4 @@
-## 🧠 Object-Oriented Programming Definitions
+## Object-Oriented Programming Definitions
 
 ---
 
