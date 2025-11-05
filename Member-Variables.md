@@ -1,26 +1,22 @@
-## Member Variables
+## Member Variables  
 
-A **member variable** is a variable that is declared inside a class but outside of any method. These variables define the properties or attributes of an object created from the class. Each object gets its own copy of the member variables, which constitutes its unique state.
+A member variable is declared inside a class but outside any method, and it represents an attribute of an object created from that class. Each object has its own copy of these variables, which together describe the object's state. Member variable is another term for an instance variable or field.  
 
-The term is often used interchangeably with **instance variable** or **field**.
+### Key Characteristics  
 
-### Key Characteristics:
-* **Scope:** They are accessible by all non-static methods within the same class.
-* **Lifetime:** A member variable is created when an object is instantiated and is destroyed when the object is destroyed.
-* **Purpose:** They hold the data that defines an object's state.
+- **Scope:** Accessible by all instance (non-static) methods in the class.  
+- **Lifetime:** Created when an object is instantiated and destroyed when the object is destroyed.  
+- **Purpose:** Holds the data that defines an object's state.  
 
-### Example
+### Example  
 
-In the `Circle` class below, `radius` and `color` are member variables. Every `Circle` object will have its own specific radius and color.
+In the `Circle` class, `radius` and `color` are member variables. Every `Circle` object has its own radius and color values.  
 
-```java
-class Circle {
-    // Member variables
-    double radius;
-    String color;
-
-    // Method
-    double getArea() {
-        return 3.14 * radius * radius;
-    }
-}
+```cpp  
+class Circle {  
+    // Member variables  
+    double radius;  
+    String color;  
+    // ...  
+}  
+```
