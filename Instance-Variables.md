@@ -1,9 +1,7 @@
-## Instance Variables
+## Instance Variables  
 
-**Instance variables** are variables defined within a class for which each instantiated object of the class has its own separate copy. In other words, they represent the *state* or attributes of an object.
+Instance variables are attributes defined inside a class that hold data specific to each object created from that class. Each object has its own copy of these variables, so changes to one object's state do not affect others. They are declared in the class body but outside any methods or constructors and are typically accessed through the object's methods.  
 
-The values of instance variables are unique to each object (instance) and are not shared among them. They are declared within a class but outside any method, constructor, or block.
+### Example  
 
-### Example
-
-If you have a `Car` class, the instance variables might be `color`, `model`, and `mileage`. Each `Car` object you create can have different values for these variables.
+In a `Car` class, `color`, `model`, and `mileage` might be instance variables. Each `Car` object can store its own values for these attributes, such as a red sedan with 50,000 miles or a blue truck with 10,000 miles.
