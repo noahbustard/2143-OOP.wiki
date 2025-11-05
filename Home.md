@@ -1,140 +1,115 @@
-## Object-Oriented Programming Definitions
+## Object-Oriented Programming Definitions  
 
----
+---  
 
-### **Class**
-A class is like a blueprint that tells the computer how to build objects.  
-It defines what data they hold and what they can do.
+### **Class**  
+A class is a template that defines the attributes (data) and methods (behaviors) that objects created from it will have.  
 
----
+---  
 
-### **Object**
-An object is something created from a class.  
-It’s like an actual product made from a blueprint.
+### **Object**  
+An object is a specific instance of a class with its own state and the ability to perform the behaviors defined by the class.  
 
----
+---  
 
-### **Constructor**
-A constructor is a special function that runs when you make a new object.  
-It usually sets up the object’s starting values.
+### **Constructor**  
+A constructor is a special method that runs when you create a new object. It sets up the object's initial state, such as assigning default values to its attributes.  
 
----
+---  
 
-### **Destructor**
-A destructor runs when an object is deleted or goes out of scope.  
-It’s where you clean up or free memory if needed.
+### **Destructor**  
+A destructor runs when an object is destroyed (for example, when it goes out of scope). It cleans up resources, such as memory or open files, that the object was using.  
 
----
+---  
 
-### **Instance**
-An instance is one specific object created from a class.  
-If a class is `Car`, then your own car is an instance of that class.
+### **Instance**  
+An instance is an individual object created from a class. If a class is `Car`, then your own car is an instance of that class.  
 
----
+---  
 
-### **Instance Variable**
-A variable that belongs to one specific object.  
-Each object gets its own copy of that variable.
+### **Instance Variable**  
+An instance variable belongs to one specific object. Each object has its own copy of the variable.  
 
----
+---  
 
-### **Class Variable**
-A variable that’s shared by every object of the same class.  
-If you change it in one object, it changes for all of them.
+### **Class Variable**  
+A class variable is shared by every object of the same class. Updating it through one instance changes it for all instances.  
 
----
+---  
 
-### **Method**
-A function that belongs to a class.  
-It’s something that an object can do.
+### **Method**  
+A method is a function defined inside a class that describes an action that an object can perform.  
 
----
+---  
 
-### **Encapsulation**
-Encapsulation means keeping an object’s data safe by only allowing access through its methods.  
-It’s like having private information hidden inside a box.
+### **Encapsulation**  
+Encapsulation is the practice of bundling data and methods together and restricting direct access to the internal state of an object. Access is provided through well‑defined interfaces.  
 
-$$
-\text{Encapsulation} = \text{Data + Protection + Access Control}
-$$
+---  
 
----
+### **Information Hiding**  
+Information hiding means other parts of the program cannot access an object's internal data directly. They interact with the object through its public methods.  
 
-### **Information Hiding**
-This means not letting other parts of the program mess directly with your object’s internal data.  
-They have to use your public methods instead.
+---  
 
----
+### **Inheritance**  
+Inheritance allows one class (the child or subclass) to reuse and extend the properties and behaviors of another class (the parent or superclass).  
 
-### **Inheritance**
-Inheritance lets one class use or change parts of another class.  
-It’s like getting your parent’s features but adding your own twist.
+---  
 
----
+### **Polymorphism**  
+Polymorphism allows objects of different classes to be treated through a common interface. The same method name can be implemented differently depending on the object's class.  
 
-### **Polymorphism**
-Polymorphism means different classes can use the same function name, but the function does something different depending on the class.
+---  
 
-$$
-\text{Same Name} \Rightarrow \text{Different Behavior}
-$$
+### **Overloading**  
+Overloading is defining multiple functions or operators with the same name that differ in their parameter types or number of parameters. For example, `add()` might add numbers in one case and concatenate strings in another.  
 
----
+---  
 
-### **Overloading**
-When two or more functions share the same name but take different inputs.  
-For example, one `add()` function might add numbers while another adds strings.
+### **Mutable**  
+A mutable object can be changed after it is created.  
 
----
+---  
 
-### **Mutable**
-Something that can be changed after it’s made.
+### **Immutable**  
+An immutable object cannot be changed once it is created. To modify its value, you create a new object.  
 
----
+---  
 
-### **Immutable**
-Something that can’t be changed once it’s created.  
-If you want to change it, you have to make a new one.
+### **Friend Function**  
+In languages like C++, a friend function is allowed to access the private and protected members of a class, even though it is not a member of that class.  
 
----
+---  
 
-### **Friend Function**
-A function that’s allowed to access private data from another class.  
-It’s like giving a key to a friend.
+### **Static Keyword**  
+The `static` keyword makes a variable or method belong to the class rather than to instances of the class. All objects share the same static members.  
 
----
+---  
 
-### **Static Keyword**
-Used to make something belong to the class instead of one object.  
-All objects share it, like a counter for how many have been made.
+### **Virtual Function**  
+A virtual function in a base class is intended to be overridden in derived classes, enabling runtime polymorphism.  
 
----
+---  
 
-### **Virtual Function**
-A function meant to be redefined in child classes so they can act differently.
+### **Multiple Inheritance**  
+Multiple inheritance allows a class to inherit from more than one base class, combining features from each.  
 
----
+---  
 
-### **Multiple Inheritance**
-When a class inherits from more than one parent class.  
-It’s like getting traits from both your mom and dad.
+### **Instantiation**  
+Instantiation is the process of creating an object from a class.  
 
----
+---  
 
-### **Instantiation**
-The act of creating an object from a class.
+### **Operator Overloading**  
+Operator overloading allows you to redefine the behavior of built‑in operators (such as `+` or `==`) for your own classes.  
 
----
+---  
 
-### **Operator Overloading**
-When you make normal operators (like `+` or `==`) work for your own custom objects.
+### **Runtime Polymorphism**  
+Runtime polymorphism occurs when the decision about which method implementation to call is made at run time rather than at compile time.  
 
----
+---  
 
-### **Runtime Polymorphism**
-When the correct version of a function is chosen while the program is running, not while it’s compiling.
-
----
-
-* * *
-
+* * * 
